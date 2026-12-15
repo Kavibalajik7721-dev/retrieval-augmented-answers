@@ -1,0 +1,4 @@
+# Product Notes
+The demo product is called Atlas.
+Atlas is a small document question-answering assistant. It searches the user's documents before generating an answer.
+The assistant should clearly say "Not in the documents." when the retrieved evidence does not support an answer.
